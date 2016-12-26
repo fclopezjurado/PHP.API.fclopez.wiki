@@ -3,6 +3,7 @@ Wiki de documentación de la práctica de MIW _PHP. ECP1. Desarrollo de una API 
 
 ## Instalación
 La carpeta raíz _PHP.API.fclopez_ con todo el código fuente, debe ser alojada en la carpeta raíz del servidor.
+
 Toda la implementación ha sido realizada, siguiendo esta estructura de directorios.
 
 ## Cliente Web Swagger y Definición de la API
