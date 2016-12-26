@@ -16,7 +16,7 @@ En el fichero [index.html](https://github.com/fclopezjurado/PHP.API.fclopez/blob
 ## Implementación de la API REST
 Las clases que representan a las entidades definidas en la BBDD se encuentran en la carpeta [models](https://github.com/fclopezjurado/PHP.API.fclopez/tree/master/src/models). Se han realizado ajustes y ampliaciones, para poder desarrollar las funcionalidades de la API.
 
-Los controladores que gestionan estas entidades e implementan la lógica de la persistencia, manejar el componente [Doctrine](http://www.doctrine-project.org/) de [Symfony]http://symfony.es/. Se encuentran en la carpeta [controllers](https://github.com/fclopezjurado/PHP.API.fclopez/tree/master/src/controllers)
+Los controladores que gestionan estas entidades e implementan la lógica de la persistencia, manejar el componente [Doctrine](http://www.doctrine-project.org/) de [Symfony](http://symfony.es/). Se encuentran en la carpeta [controllers](https://github.com/fclopezjurado/PHP.API.fclopez/tree/master/src/controllers)
 
 Para la definición de las rutas, se han implementado unos proveedores de rutas. Estas rutas se han definido en dos proveedores, en función de la entidad involucrada. Las rutas relacionadas con la entidad [User](https://github.com/fclopezjurado/PHP.API.fclopez/blob/master/src/models/User.php) se encuentran en [UserRoutesProvider](https://github.com/fclopezjurado/PHP.API.fclopez/blob/master/src/routes/UserRoutesProvider.php). Las rutas relacionadas con la entidad [Result](https://github.com/fclopezjurado/PHP.API.fclopez/blob/master/src/models/Result.php) se encuentran en [ResultRoutesProvider](https://github.com/fclopezjurado/PHP.API.fclopez/blob/master/src/routes/ResultRoutesProvider.php)
 
