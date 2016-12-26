@@ -24,3 +24,9 @@ El resto de ficheros que se encuentran en [src](https://github.com/fclopezjurado
 
 ## Logs del sistema
 Los logs se que generan en la utilización del [Cliente Web Swagger] o peticiones realizadas a través del cualquier cliente REST, se almacenan en [/logs/app.log](https://github.com/fclopezjurado/PHP.API.fclopez/blob/master/logs/app.log). Los generados por las pruebas unitarias con [PHPUnit](https://phpunit.de/) alojadas en [/tests](https://github.com/fclopezjurado/PHP.API.fclopez/tree/master/tests), se almacenan en [/tests/logs/app.log](https://github.com/fclopezjurado/PHP.API.fclopez/blob/master/tests/logs/app.log).
+
+## Pruebas unitarias de entidades
+Las pruebas unitarias de las entidades [User](https://github.com/fclopezjurado/PHP.API.fclopez/blob/master/src/models/User.php) y [Result](https://github.com/fclopezjurado/PHP.API.fclopez/blob/master/src/models/Result.php) implementadas con [PHPUnit](https://phpunit.de/), se encuentran almacenadas respectivamente en [UserTest](https://github.com/fclopezjurado/PHP.API.fclopez/blob/master/tests/models/UserTest.php) y [ResultTest](https://github.com/fclopezjurado/PHP.API.fclopez/blob/master/tests/models/ResultTest.php)
+
+## Pruebas funcionales de la API REST
+Las pruebas unitarias de las entidades [User](https://github.com/fclopezjurado/PHP.API.fclopez/blob/master/src/models/User.php) y [Result](https://github.com/fclopezjurado/PHP.API.fclopez/blob/master/src/models/Result.php) implementadas con [PHPUnit](https://phpunit.de/), se encuentran almacenadas respectivamente en [UserTest](https://github.com/fclopezjurado/PHP.API.fclopez/blob/master/tests/models/UserTest.php) y [ResultTest](https://github.com/fclopezjurado/PHP.API.fclopez/blob/master/tests/models/ResultTest.php)
