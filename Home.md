@@ -6,9 +6,20 @@ La carpeta raíz _PHP.API.fclopez_ con todo el código fuente, debe ser alojada 
 
 Toda la implementación ha sido realizada, siguiendo esta estructura de directorios.
 
-## Cliente Web Swagger y Definición de la API
+## Cliente Web Swagger y Definición de la API REST
 Se ha hecho uso del cliente swagger que se encuentra en [PHP.API.fclopez/public/api-docs](https://github.com/fclopezjurado/PHP.API.fclopez/tree/master/public/api-docs).
 
-La definición de la API se ha realizado en formato JSON y se encuentra en el fichero [swagger.json](https://github.com/fclopezjurado/PHP.API.fclopez/blob/master/public/api-docs/models/swagger.json).
+La definición de la API REST se ha realizado en formato JSON y se encuentra en el fichero [swagger.json](https://github.com/fclopezjurado/PHP.API.fclopez/blob/master/public/api-docs/models/swagger.json).
 
-En el fichero [index.html](https://github.com/fclopezjurado/PHP.API.fclopez/blob/master/public/api-docs/index.html) también se han realizado ajustes, para que el cliente web swagger pueda cargar correctamente el fichero [swagger.json](https://github.com/fclopezjurado/PHP.API.fclopez/blob/master/public/api-docs/models/swagger.json), con la definición de la API
+En el fichero [index.html](https://github.com/fclopezjurado/PHP.API.fclopez/blob/master/public/api-docs/index.html) también se han realizado ajustes, para que el cliente web swagger pueda cargar correctamente el fichero [swagger.json](https://github.com/fclopezjurado/PHP.API.fclopez/blob/master/public/api-docs/models/swagger.json), con la definición de la API REST
+
+## Implementación de la API REST
+Las clases que representan a las entidades definidas en la BBDD se encuentran en la carpeta [models](https://github.com/fclopezjurado/PHP.API.fclopez/tree/master/src/models). Se han realizado ajustes y ampliaciones, para poder desarrollar las funcionalidades de la API.
+
+Los controladores que gestionan estas entidades e implementan la lógica de la persistencia, manejar el componente [Doctrine](http://www.doctrine-project.org/) de [Symfony]http://symfony.es/. Se encuentran en la carpeta [controllers](https://github.com/fclopezjurado/PHP.API.fclopez/tree/master/src/controllers)
+
+Para la definición de las rutas, se han implementado unos proveedores de rutas. Estas rutas se han definido en dos proveedores, en función de la entidad involucrada. Las rutas relacionadas con la entidad [User](https://github.com/fclopezjurado/PHP.API.fclopez/blob/master/src/models/User.php) se encuentran en [UserRoutesProvider](https://github.com/fclopezjurado/PHP.API.fclopez/blob/master/src/routes/UserRoutesProvider.php). Las rutas relacionadas con la entidad [Result](https://github.com/fclopezjurado/PHP.API.fclopez/blob/master/src/models/Result.php) se encuentran en [ResultRoutesProvider](https://github.com/fclopezjurado/PHP.API.fclopez/blob/master/src/routes/ResultRoutesProvider.php)
+
+El resto de ficheros que se encuentran en [src](https://github.com/fclopezjurado/PHP.API.fclopez/tree/master/src) podrían haber sido alojados en [config](https://github.com/fclopezjurado/PHP.API.fclopez/tree/master/src/config). No ha sido así, por preservar su ubicación respecto a la versión inicial del producto.
+
+## Logs del sistema
