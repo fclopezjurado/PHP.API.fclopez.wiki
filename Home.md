@@ -37,4 +37,4 @@ Tambien el comportamiento de la ruta raiz _/_ que debe de redirigir al [Cliente 
 
 A mencionar, todas las pruebas funcionales realizadas, se apoyan en otra prueba funcional que simula el comportamiento de una petición y su correspondiente respuesta. Esta funcionalidad se encuentra implementada en la clase [RunAppTest](https://github.com/fclopezjurado/PHP.API.fclopez/blob/master/tests/routes/RunAppTest.php)
 
-### NOTA: Todas las pruebas funcionales, necesitan que todas las tablas de la BBDD se encuentren vacías y sus índices autoincrementales sin inicializar, para su correcto funcionamiento. ###
+#### NOTA: Todas las pruebas funcionales, necesitan que todas las tablas de la BBDD se encuentren vacías y sus índices autoincrementales sin inicializar, para su correcto funcionamiento. ####
