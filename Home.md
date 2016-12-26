@@ -23,3 +23,4 @@ Para la definición de las rutas, se han implementado unos proveedores de rutas.
 El resto de ficheros que se encuentran en [src](https://github.com/fclopezjurado/PHP.API.fclopez/tree/master/src) podrían haber sido alojados en [config](https://github.com/fclopezjurado/PHP.API.fclopez/tree/master/src/config). No ha sido así, por preservar su ubicación respecto a la versión inicial del producto.
 
 ## Logs del sistema
+Los logs se que generan en la utilización del [Cliente Web Swagger] o peticiones realizadas a través del cualquier cliente REST, se almacenan en [/logs/app.log](https://github.com/fclopezjurado/PHP.API.fclopez/blob/master/logs/app.log). Los generados por las pruebas unitarias con [PHPUnit](https://phpunit.de/) alojadas en [/tests](https://github.com/fclopezjurado/PHP.API.fclopez/tree/master/tests), se almacenan en [/tests/logs/app.log](https://github.com/fclopezjurado/PHP.API.fclopez/blob/master/tests/logs/app.log).
